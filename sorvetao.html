@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSS/sorvetao.css">
+    <link rel="icon" type="image/png" href="images/logo.png">
+    <title>ExactsForms - Função Horária do Espaço</title>
+</head>
+<body>
+    <h1 class="title">ㅤ<a class="semlink" href="index.html">ExactsForms</a>ㅤ</h1>
+
+<br/><br/><br/><br/>
+
+    <table align="center" class="corpo">
+        <tr>
+            <th><h3>Função Horária do Espaço</h3></th>
+        </tr>
+        <tr>
+            <th><img src="images/sorvetao.png" alt=""></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><label for="So"><span title="Espaco Inicial">S<sub>o</sub></span> </label><input class="valores" id="So" name="espacoinicial" type="number">ㅤㅤㅤㅤㅤ<label for="Vo"><span title="Velocidade Inicial">v<sub>o</sub></span> </label><input class="valores" id="Vo" name="velocidadeinicial" type="number"></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><label for="t"><span title="Tempo">t</span> </label><input class="valores" name="tempo" id="T" type="number">ㅤㅤㅤㅤㅤ<label for="A"><span title="Aceleração">a</span> </label><input class="valores" id="A" name="Aceleração" type="number"></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th><button onclick="pegarValor()" class="botao" >Calcular!</button></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><b>RESULTADO :</b></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><table align="center" class="resultado"><tr><th><div id="resultado"></div></th></tr></table></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th><hr/></th>
+        </tr>
+        <tr>
+            <th><h3>Espaço Inicial</h3></th>
+        </tr>
+        <tr>
+            <th class="removeB">Para calcular o Espaco Inicial, é preciso ter o valor do Espaço.</th>
+        </tr>
+        <tr>
+            <th><img src="images/espacoinicialSorvetao.png" alt=""></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><label for="S"><span title="Espaco">S</span> </label><input class="valores" id="S" name="espaco" type="number">ㅤㅤㅤㅤㅤ<label for="Vo1"><span title="Velocidade Inicial">v<sub>o</sub></span> </label><input class="valores" id="Vo1" name="velocidadeinicial1" type="number"></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><label for="t1"><span title="Tempo">t</span> </label><input class="valores" name="tempo1" id="T1" type="number">ㅤㅤㅤㅤㅤ<label for="A1"><span title="Aceleração">a</span> </label><input class="valores" id="A1" name="Aceleração1" type="number"></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th><button onclick="pegarValor1()" class="botao" >Calcular!</button></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><b>RESULTADO :</b></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><table align="center" class="resultado"><tr><th><div id="resultado1"></div></th></tr></table></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th><hr/></th>
+        </tr>
+        <tr>
+            <th><h3>Tempo</h3></th>
+        </tr>
+        <tr>
+            <th class="removeB">Para calcular o Tempo, é preciso ter o valor do Espaço.</th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th><img src="images/tempoSorvetao.png" alt=""></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><label for="S1"><span title="Espaco">S</span> </label><input class="valores" id="S1" name="espaco1" type="number">ㅤㅤㅤㅤㅤ<label for="So1"><span title="Espaco Inicial">S<sub>o</sub></span> </label><input class="valores" id="So1" name="espacoinicial1" type="number"></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><label for="Vo2"><span title="Velocidade Inicial">v<sub>o</sub></span> </label><input class="valores" name="Vo2" id="Vo2" type="number">ㅤㅤㅤㅤㅤ<label for="A2"><span title="Aceleração">a</span> </label><input class="valores" id="A2" name="Aceleração2" type="number"></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th><button onclick="pegarValor2()" class="botao" >Calcular!</button></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><b>RESULTADO :</b></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><table align="center" class="resultado"><tr><th><div id="resultado2"></div></th></tr></table></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th><hr/></th>
+        </tr>
+        <tr>
+            <th><h3>Aceleração</h3></th>
+        </tr>
+        <tr>
+            <th class="removeB">Para calcular a Aceleração, é preciso ter o valor do Espaço.</th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th><img src="images/aceleracaoSorvetao.png" alt=""></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><label for="S2"><span title="Espaco">S</span> </label><input class="valores" id="S2" name="espaco2" type="number">ㅤㅤㅤㅤㅤ<label for="So2"><span title="Espaco Inicial">S<sub>o</sub></span> </label><input class="valores" id="So2" name="espacoinicial2" type="number"></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><label for="Vo3"><span title="Velocidade Inicial">v<sub>o</sub></span> </label><input class="valores" name="Vo3" id="Vo3" type="number">ㅤㅤㅤㅤㅤ<label for="T2"><span title="Tempo">t</span> </label><input class="valores" id="T2" name="Tempo2" type="number"></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th><button onclick="pegarValor3()" class="botao" >Calcular!</button></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><b>RESULTADO :</b></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><table align="center" class="resultado"><tr><th><div id="resultado3"></div></th></tr></table></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th><hr/></th>
+        </tr>
+        <tr>
+            <th><h3>Velocidade Inicial</h3></th>
+        </tr>
+        <tr>
+            <th class="removeB">Para calcular a Velocidade Inicial, é preciso ter o valor do Espaço.</th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th><img src="images/velocidadeinicialSorvetao.png" alt=""></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><label for="S3"><span title="Espaco">S</span> </label><input class="valores" id="S3" name="espaco3" type="number">ㅤㅤㅤㅤㅤ<label for="So3"><span title="Espaco Inicial">S<sub>o</sub></span> </label><input class="valores" id="So3" name="espacoinicial3" type="number"></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><label for="A3"><span title="Aceleração">a</span> </label><input class="valores" name="A3" id="A3" type="number">ㅤㅤㅤㅤㅤ<label for="T3"><span title="Tempo">t</span> </label><input class="valores" id="T3" name="Tempo3" type="number"></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th><button onclick="pegarValor4()" class="botao" >Calcular!</button></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><b>RESULTADO :</b></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><table align="center" class="resultado"><tr><th><div id="resultado4"></div></th></tr></table></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+    </table>
+    
+<br/><br/><br/><br/>
+
+<div class="rodape">
+    <p><a class="semlink" href="contato.html">Contato</a></p>
+    <p><a class="semlink" href="PF.html">PF</a></p>
+    <p><a href="sobre.html" class="semlink">Sobre</a></p>
+</div>
+
+<br/>
+
+    <script src="JS/sorvetao.js"></script>
+</body>
+</html>

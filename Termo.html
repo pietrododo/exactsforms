@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSS/epg.css">
+    <link rel="icon" type="image/png" href="images/logo.png">
+    <title>ExactsForms - Juros Simples</title>
+</head>
+<body>
+    <h1 class="title">ㅤ<a class="semlink" href="index.html">ExactsForms</a>ㅤ</h1>
+
+<br/><br/><br/><br/>
+
+    <table align="center" class="corpo">
+        <tr>
+            <th><h2>Conversão de Celsius e Fahrenheit</h2></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th><h3>Celsius → Fahrenheit</h3></th>
+        </tr>
+        <tr>
+            <th><img src="images/CeleFah.png" alt=""></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><label for="C"><span title="Celsius">C</span> </label><input class="valores" id="C" name="Celsius" type="number"></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th><button onclick="pegarValor()" class="botao" >Calcular!</button></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><b>RESULTADO :</b></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><table align="center" class="resultado"><tr><th><div id="resultado"></div></th></tr></table></th>
+        </tr>
+        <tr>
+            <th><hr/></th>
+        </tr>
+        <tr>
+            <th><h3>Fahrenheit → Celsius</h3></th>
+        </tr>
+        <tr>
+            <th><img src="images/fahecel.png" alt=""></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><label for="F"><span = title="Fahrenheit">F</span> </label><input class="valores" id="F" name="F" type="number"></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th><button onclick="pegarValor1()" class="botao" >Calcular!</button></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><b>RESULTADO :</b></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><table align="center" class="resultado"><tr><th><div id="resultado1"></div></th></tr></table></th>
+        </tr>
+        <tr>
+            <th><hr></th>
+        </tr>
+        <tr>
+            <th><h2>Conversão entre Celsius e Kelvin</h2></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th><h3>Celsius → Kelvin</h3></th>
+        </tr>
+        <tr>
+            <th><img src="images/kelecel.png" alt=""></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><label for="C1"><span title="Celsius">C</span> </label><input class="valores" id="C1" name="C1" type="number"></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th><button onclick="pegarValor2()" class="botao" >Calcular!</button></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><b>RESULTADO :</b></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><table align="center" class="resultado"><tr><th><div id="resultado2"></div></th></tr></table></th>
+        </tr>
+        <tr>
+            <th><hr/></th>
+        </tr>
+        <tr>
+            <th><h3>Kelvin → Celsius</h3></th>
+        </tr>
+        <tr>
+            <th><img src="images/celekel.png" alt=""></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><label for="C2"><span title="Kelvin">K</span> </label><input class="valores" id="C2" name="C2" type="number"></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th><button onclick="pegarValor3()" class="botao" >Calcular!</button></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><b>RESULTADO :</b></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><table align="center" class="resultado"><tr><th><div id="resultado3"></div></th></tr></table></th>
+        </tr>
+        <tr>
+            <th><hr/></th>
+        </tr>
+        <tr>
+            <th><h2>Conversão entre Fahrenheit e Kelvin</h2></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th><h3>Fahrenheit → Kelvin</h3></th>
+        </tr>
+        <tr>
+            <th><img src="images/fahekel.png" alt=""></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><label for="F1"><span = title="Fahrenheit">F</span> </label><input class="valores" id="F1" name="F1" type="number"></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th><button onclick="pegarValor4()" class="botao" >Calcular!</button></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><b>RESULTADO :</b></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><table align="center" class="resultado"><tr><th><div id="resultado4"></div></th></tr></table></th>
+        </tr>
+        <tr>
+            <th><hr/></th>
+        </tr>
+        <tr>
+            <th><h3>Kelvin → Fahrenheit</h3></th>
+        </tr>
+        <tr>
+            <th><img src="images/kelefah.png" alt=""></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><label for="K1"><span title="Kelvin">K</span> </label><input class="valores" id="K1" name="K1" type="number"></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th><button onclick="pegarValor5()" class="botao" >Calcular!</button></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><b>RESULTADO :</b></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><table align="center" class="resultado"><tr><th><div id="resultado5"></div></th></tr></table></th>
+        </tr>
+        <tr>
+            <th><hr/></th>
+        </tr>
+        <tr>
+            <th><h2>Capacidade Térmica & Calor Específico</h2></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th><h3>Capacidade Térmica</h3></th>
+        </tr>
+        <tr>
+            <th><img src="images/Capacidade.png" alt=""></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><label for="Q"><span title="Calor">Q</span> </label><input class="valores" id="Q" name="Q" type="number">ㅤㅤㅤㅤㅤ<label for="T"><span title="Variação da Temperatura">ΔT</span> </label><input class="valores" id="T" name="deltaT" type="number"></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th><button onclick="pegarValor6()" class="botao" >Calcular!</button></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><b>RESULTADO :</b></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><table align="center" class="resultado"><tr><th><div id="resultado6"></div></th></tr></table></th>
+        </tr>
+        <tr>
+            <th><hr/></th>
+        </tr>
+        <tr>
+            <th><h3>Calor Específico</h3></th>
+        </tr>
+        <tr>
+            <th><img src="images/CalorEsp.png" alt=""></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><label for="Q1"><span title="Calor">Q</span> </label><input class="valores" id="Q1" name="Q1" type="number">ㅤㅤㅤㅤㅤ<label for="T1"><span title="Variação da Temperatura">ΔT</span> </label><input class="valores" id="T1" name="T1" type="number">ㅤㅤㅤㅤㅤ<label for="M"><span title="Massa">m</span> </label><input class="valores" id="M" name="M" type="number"></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th><button onclick="pegarValor7()" class="botao" >Calcular!</button></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><b>RESULTADO :</b></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><table align="center" class="resultado"><tr><th><div id="resultado7"></div></th></tr></table></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+    </table>
+
+<br/><br/><br/><br/>
+
+<div class="rodape">
+    <p><a class="semlink" href="contato.html">Contato</a></p>
+    <p><a class="semlink" href="PF.html">PF</a></p>
+    <p><a href="sobre.html" class="semlink">Sobre</a></p>
+</div>
+
+<br/>
+
+    <script src="JS/termo.js"></script>
+</body>
+</html>

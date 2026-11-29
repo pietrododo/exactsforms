@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSS/epg.css">
+    <link rel="icon" type="image/png" href="images/logo.png">
+    <title>ExactsForms - Energia Potencial Gravitacional</title>
+</head>
+<body>
+    <h1 class="title">ㅤ<a class="semlink" href="index.html">ExactsForms</a>ㅤ</h1>
+
+<br/><br/><br/><br/>
+
+    <table align="center" class="corpo">
+        <tr>
+            <th><h3>Energia Potencial Gravitacional</h3></th>
+        </tr>
+        <tr>
+            <th><img src="images/epg.png" alt=""></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><label for="M"><span title="Massa">m</span> </label><input class="valores" id="M" name="Massa" type="number">ㅤㅤㅤㅤㅤ<label for="G"><span title="Gravidade">g</span> </label><input class="valores" id="G" name="Gravidade" type="number">ㅤㅤㅤㅤㅤ<label for="H"><span title="Altura">h</span> <input class="valores" name="Altura" id="H" type="number"></label></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th><button onclick="pegarValor()" class="botao" >Calcular!</button></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><b>RESULTADO :</b></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><table align="center" class="resultado"><tr><th><div id="resultado"></div></th></tr></table></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th><hr/></th>
+        </tr>
+        <tr>
+            <th><h3>Massa</h3></th>
+        </tr>
+        <tr>
+            <th class="removeB">Para calcular a Massa, é preciso ter o valor da Energia Potencial Gravitacional.</th>
+        </tr>
+        <tr>
+            <th><img src="images/MassaEPG.png" alt=""></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><label for="EPG"><span title="Energia Potencial Gravitacional">E<sub>pg</sub></span> </label><input class="valores" id="EPG" name="EPG" type="number">ㅤㅤㅤㅤㅤ<label for="G1"><span title="Gravidade">g</span> </label><input class="valores" id="G1" name="Gravidade1" type="number">ㅤㅤㅤㅤㅤ<label for="H1"><span title="Altura">h</span> <input class="valores" name="Altura1" id="H1" type="number"></label></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th><button onclick="pegarValor1()" class="botao" >Calcular!</button></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><b>RESULTADO :</b></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><table align="center" class="resultado"><tr><th><div id="resultado1"></div></th></tr></table></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th><hr/></th>
+        </tr>
+        <tr>
+            <th><h3>Altura</h3></th>
+        </tr>
+        <tr>
+            <th class="removeB">Para calcular a Altura, é preciso ter o valor da Energia Potencial Gravitacional.</th>
+        </tr>
+        <tr>
+            <th><img src="images/altura.png" alt=""></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><label for="EPG1"><span title="Energia Potencial Gravitacional">E<sub>pg</sub></span> </label><input class="valores" id="EPG1" name="EPG1" type="number">ㅤㅤㅤㅤㅤ<label for="G2"><label for="G1"><span title="Gravidade">g</span> </label><input class="valores" id="G2" name="Gravidade2" type="number">ㅤㅤㅤㅤㅤ<label for="M1"><span title="Massa">m</span> <input class="valores" name="Altura1" id="M1" type="number"></label></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th><button onclick="pegarValor2()" class="botao" >Calcular!</button></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><b>RESULTADO :</b></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><table align="center" class="resultado"><tr><th><div id="resultado2"></div></th></tr></table></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th><hr/></th>
+        </tr>
+        <tr>
+            <th><h3>Aceleração da Gravidade</h3></th>
+        </tr>
+        <tr>
+            <th class="removeB">Para calcular a Aceleração da Gravidade, é preciso ter o valor da Energia Potencial Gravitacional.</th>
+        </tr>
+        <tr>
+            <th><img src="images/gravidade.png" alt=""></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><label for="EPG2"><span title="Energia Potencial Gravitacional">E<sub>pg</sub></span> </label><input class="valores" id="EPG2" name="EPG2" type="number">ㅤㅤㅤㅤㅤ<label for="H2"><span title="Altura">h</span> </label><input class="valores" id="H2" name="H2" type="number">ㅤㅤㅤㅤㅤ<label for="M2"><span title="Massa">m</span> <input class="valores" name="Altura2" id="M2" type="number"></label></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th><button onclick="pegarValor3()" class="botao" >Calcular!</button></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><b>RESULTADO :</b></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><table align="center" class="resultado"><tr><th><div id="resultado3"></div></th></tr></table></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+    </table>
+    
+<br/><br/><br/><br/>
+
+<div class="rodape">
+    <p><a class="semlink" href="contato.html">Contato</a></p>
+    <p><a class="semlink" href="PF.html">PF</a></p>
+    <p><a href="sobre.html" class="semlink">Sobre</a></p>
+</div>
+
+<br/>
+
+    <script src="JS/epg.js"></script>
+</body>
+</html>

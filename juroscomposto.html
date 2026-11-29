@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSS/velocidademedia.css">
+    <link rel="icon" type="image/png" href="images/logo.png">
+    <title>ExactsForms - Juros Composto</title>
+</head>
+<body>
+    <h1 class="title">ㅤ<a class="semlink" href="index.html">ExactsForms</a>ㅤ</h1>
+
+<br/><br/><br/><br/>
+
+    <table align="center" class="corpo">
+        <tr>
+            <th><h3>Juros Composto</h3></th>
+        </tr>
+        <tr>
+            <th><img src="images/Juroscomposto.png" alt=""></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><label for="C"><span title="Capital">C</span> </label><input class="valores" id="C" name="Capital" type="number">ㅤㅤㅤㅤㅤ<label for="I"><span title="Taxa de Juros">i</span> </label><input class="valores" id="I" name="I" type="number">ㅤㅤㅤㅤㅤ<label for="T"><span title="Tempo">t</span> <input class="valores" name="T" id="T" type="number"></label></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th><button onclick="pegarValor()" class="botao" >Calcular!</button></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><b>RESULTADO :</b></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><table align="center" class="resultado"><tr><th><div id="resultado"></div></th></tr></table></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th><hr/></th>
+        </tr>
+        <tr>
+            <th><h3>Capital</h3></th>
+        </tr>
+        <tr>
+            <th class="removeB">Para calcular a Capital, é preciso ter o valor do Juros.</th>
+        </tr>
+        <tr>
+            <th><img src="images/CapitalComposta.png" alt=""></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><label for="J"><span title="Montante">M</span> </label><input class="valores" id="J" name="J" type="number">ㅤㅤㅤㅤㅤ<label for="I1"><span title="Taxa de Juros">i</span> </label><input class="valores" id="I1" name="I1" type="number">ㅤㅤㅤㅤㅤ<label for="T1"><span title="Tempo">t</span> <input class="valores" name="T1" id="T1" type="number"></label></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th><button onclick="pegarValor1()" class="botao" >Calcular!</button></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><b>RESULTADO :</b></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><table align="center" class="resultado"><tr><th><div id="resultado1"></div></th></tr></table></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th><hr/></th>
+        </tr>
+        <tr>
+            <th><h3>Taxa de Juros</h3></th>
+        </tr>
+        <tr>
+            <th class="removeB">Para calcular a Taxa de Juros, é preciso ter o valor do Juros.</th>
+        </tr>
+        <tr>
+            <th><img src="images/taxacomposta.png" alt=""></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><label for="J1"><span title="Montante">M</span> </label><input class="valores" id="J1" name="J1" type="number">ㅤㅤㅤㅤㅤ<label for="C1"><span title="Capital">C</span> </label><input class="valores" id="C1" name="C1" type="number">ㅤㅤㅤㅤㅤ<label for="T2"><span title="Tempo">t</span> <input class="valores" name="T2" id="T2" type="number"></label></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th><button onclick="pegarValor2()" class="botao" >Calcular!</button></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><b>RESULTADO :</b></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><table align="center" class="resultado"><tr><th><div id="resultado2"></div></th></tr></table></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th><hr/></th>
+        </tr>
+        <tr>
+            <th><h3>Tempo</h3></th>
+        </tr>
+        <tr>
+            <th class="removeB">Para calcular o Tempo, é preciso ter o valor da Juros.</th>
+        </tr>
+        <tr>
+            <th><img src="images/tempoComposto.png" alt=""></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><label for="J2"><span title="Montante">M</span> </label><input class="valores" id="J2" name="J2" type="number">ㅤㅤㅤㅤㅤ<label for="C2"><span title="Capital">C</span> </label><input class="valores" id="C2" name="C2" type="number">ㅤㅤㅤㅤㅤ<label for="I2"><span title="Taxa de Juros">i</span> <input class="valores" name="I2" id="I2" type="number"></label></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th><button onclick="pegarValor3()" class="botao" >Calcular!</button></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><b>RESULTADO :</b></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><table align="center" class="resultado"><tr><th><div id="resultado3"></div></th></tr></table></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+    </table>
+
+<br/><br/><br/><br/>
+
+<div class="rodape">
+    <p><a class="semlink" href="contato.html">Contato</a></p>
+    <p><a class="semlink" href="PF.html">PF</a></p>
+    <p><a href="sobre.html" class="semlink">Sobre</a></p>
+</div>
+
+<br/>
+
+    <script src="JS/juroscomposto.js"></script>
+</body>
+</html>

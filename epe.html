@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSS/epe.css">
+    <link rel="icon" type="image/png" href="images/logo.png">
+    <title>ExactsForms - Energia Potencial Elástica</title>
+</head>
+<body>
+    <h1 class="title">ㅤ<a class="semlink" href="index.html">ExactsForms</a>ㅤ</h1>
+
+<br/><br/><br/><br/>
+
+    <table align="center" class="corpo">
+        <tr>
+            <th><h3>Energia Potencial Elástica</h3></th>
+        </tr>
+        <tr>
+            <th><img src="images/epe.png" alt=""></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><label for="K"><span title="Constante Elástica">k</span> </label><input class="valores" id="K" name="ConstanteElastica" type="number">ㅤㅤㅤㅤㅤ<label for="X"><span title="Deformação">x</span> </label><input class="valores" id="X" name="Deformação" type="number"></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th><button onclick="pegarValor()" class="botao" >Calcular!</button></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><b>RESULTADO :</b></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><table align="center" class="resultado"><tr><th><div id="resultado"></div></th></tr></table></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th><hr/></th>
+        </tr>
+        <tr>
+            <th><h3>Constante Elástica</h3></th>
+        </tr>
+        <tr>
+            <th class="removeB">Para calcular a Constante Elástica, é preciso ter o valor da Energia Potencial Elástica.</th>
+        </tr>
+        <tr>
+            <th><img src="images/constateK.png" alt=""></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><label for="EPE"><span title="Energia Potencial Elástica">E<sub>pe</sub></span> </label><input class="valores" id="EPE" name="EPE" type="number">ㅤㅤㅤㅤㅤ<label for="X1"><span title="Deformação">x</span> </label><input class="valores" id="X1" name="Deformação1" type="number"></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th><button onclick="pegarValor1()" class="botao" >Calcular!</button></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><b>RESULTADO :</b></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><table align="center" class="resultado"><tr><th><div id="resultado1"></div></th></tr></table></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th><hr/></th>
+        </tr>
+        <tr>
+            <th><h3>Deformação</h3></th>
+        </tr>
+        <tr>
+            <th class="removeB">Para calcular a Deformação, é preciso ter o valor da Energia Potencial Elástica.</th>
+        </tr>
+        <tr>
+            <th><img src="images/deformacao.png" alt=""></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><label for="EPE1"><span title="Energia Potencial Elástica">E<sub>pe</sub></span> </label><input class="valores" id="EPE1" name="EPE1" type="number">ㅤㅤㅤㅤㅤ<label for="K1"><span title="Constante Elástica">k</span> </label><input class="valores" id="K1" name="K1" type="number"></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th><button onclick="pegarValor2()" class="botao" >Calcular!</button></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><b>RESULTADO :</b></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><table align="center" class="resultado"><tr><th><div id="resultado2"></div></th></tr></table></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+    </table>
+    
+<br/><br/><br/><br/>
+
+<div class="rodape">
+    <p><a class="semlink" href="contato.html">Contato</a></p>
+    <p><a class="semlink" href="PF.html">PF</a></p>
+    <p><a href="sobre.html" class="semlink">Sobre</a></p>
+</div>
+
+<br/>
+
+    <script src="JS/epe.js"></script>
+</body>
+</html>

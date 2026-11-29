@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSS/espacomu.css">
+    <link rel="icon" type="image/png" href="images/logo.png">
+    <title>ExactsForms - Espaço MU</title>
+</head>
+<body>
+    <h1 class="title">ㅤ<a class="semlink" href="index.html">ExactsForms</a>ㅤ</h1>
+
+<br/><br/><br/><br/>
+
+    <table align="center" class="corpo">
+        <tr>
+            <th><h3>Espaço (Movimento Uniforme)</h3></th>
+        </tr>
+        <tr>
+            <th><img src="images/espacomu.png" alt=""></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><label for="So"><span title="Espaço Inicial">S<sub>o</sub></span> </label><input class="valores" id="So" name="espacoinicial" type="number">ㅤㅤㅤㅤㅤ<label for="V"><span title="Velocidade">v</span> </label><input class="valores" id="V" name="velocidade" type="number">ㅤㅤㅤㅤㅤ<label for="t"><span title="Tempo">t</span> <input class="valores" name="tempo" id="T" type="number"></label></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th><button onclick="pegarValor()" class="botao" >Calcular!</button></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><b>RESULTADO :</b></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><table align="center" class="resultado"><tr><th><div id="resultado"></div></th></tr></table></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th><hr/></th>
+        </tr>
+        <tr>
+            <th><h3>Espaço Inicial</h3></th>
+        </tr>
+        <tr>
+            <th class="removeB">Para calcular o Espaço Inicial, é preciso ter o valor do Espaço.</th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th><img src="images/espacoinicial.png" alt=""></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><label for="S"><span title="Espaço">S</span> </label><input class="valores" id="S" name="espaco" type="number">ㅤㅤㅤㅤㅤ<label for="V1"><span title="Velocidade">v</span> </label><input class="valores" id="V1" name="velocidade1" type="number">ㅤㅤㅤㅤㅤ<label for="t1"><span title="Tempo">t</span> <input class="valores" name="tempo1" id="T1" type="number"></label></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th><button onclick="pegarValor1()" class="botao" >Calcular!</button></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><b>RESULTADO :</b></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><table align="center" class="resultado"><tr><th><div id="resultado1"></div></th></tr></table></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th><hr/></th>
+        </tr>
+        <tr>
+            <th><h3>Velocidade</h3></th>
+        </tr>
+        <tr>
+            <th class="removeB">Para calcular a Velocidade, é preciso ter o valor do Espaço.</th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th><img src="images/velocidadeMU.png" alt=""></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><label for="S1"><span title="Espaço">S</span> </label><input class="valores" id="S1" name="espaco1" type="number">ㅤㅤㅤㅤㅤ<label for="So1"><span title="Espaço Inicial">S<sub>o</sub></span> </label><input class="valores" id="So1" name="So1" type="number">ㅤㅤㅤㅤㅤ<label for="t2"><span title="Tempo">t</span> <input class="valores" name="tempo1" id="T2" type="number"></label></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th><button onclick="pegarValor2()" class="botao" >Calcular!</button></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><b>RESULTADO :</b></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><table align="center" class="resultado"><tr><th><div id="resultado2"></div></th></tr></table></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th><hr/></th>
+        </tr>
+        <tr>
+            <th><h3>Tempo</h3></th>
+        </tr>
+        <tr>
+            <th class="removeB">Para calcular o Tempo, é preciso ter o valor do Espaço.</th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th><img src="images/tempoMU.png" alt=""></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><label for="S2"><span title="Espaço">S</span> </label><input class="valores" id="S2" name="espaco2" type="number">ㅤㅤㅤㅤㅤ<label for="So2"><span title="Espaço Inicial">S<sub>o</sub></span> </label><input class="valores" id="So2" name="So2" type="number">ㅤㅤㅤㅤㅤ<label for="V2"><span title="Velocidade">v</span> <input class="valores" name="V2" id="V2" type="number"></label></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th><button onclick="pegarValor3()" class="botao" >Calcular!</button></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><b>RESULTADO :</b></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><table align="center" class="resultado"><tr><th><div id="resultado3"></div></th></tr></table></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+    </table>
+    
+<br/><br/><br/><br/>
+
+<div class="rodape">
+    <p><a class="semlink" href="contato.html">Contato</a></p>
+    <p><a class="semlink" href="PF.html">PF</a></p>
+    <p><a href="sobre.html" class="semlink">Sobre</a></p>
+</div>
+
+<br/>
+
+    <script src="JS/espacomu.js"></script>
+</body>
+</html>

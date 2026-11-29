@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSS/torriceli.css">
+    <link rel="icon" type="image/png" href="images/logo.png">
+    <title>ExactsForms - Equação de Torriceli</title>
+</head>
+<body>
+    <h1 class="title">ㅤ<a class="semlink" href="index.html">ExactsForms</a>ㅤ</h1>
+
+<br/><br/><br/><br/>
+
+    <table align="center" class="corpo">
+        <tr>
+            <th><h3>Equação de Torriceli</h3></th>
+        </tr>
+        <tr>
+            <th><img src="images/torriceli.png" alt=""></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><label for="Vo"><span title="Velocidade Inicial">v<sub>o</sub></span> </label><input class="valores" id="Vo" name="velocidadeinicial" type="number">ㅤㅤㅤㅤㅤ<label for="A"><span title="Aceleração">a</span> </label><input class="valores" id="A" name="Aceleração" type="number">ㅤㅤㅤㅤㅤ<label for="S"><span title="Variação do Espaço">ΔS</span> <input class="valores" name="espaco" id="S" type="number"></label></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th><button onclick="pegarValor()" class="botao" >Calcular!</button></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><b>RESULTADO :</b></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><table align="center" class="resultado"><tr><th><div id="resultado"></div></th></tr></table></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th><hr/></th>
+        </tr>
+        <tr>
+            <th><h3>Velocidade Inicial</h3></th>
+        </tr>
+        <tr>
+            <th class="removeB">Para calcular a Velocidade Inicial, é preciso ter o valor da Velocidade.</th>
+        </tr>
+        <tr>
+            <th><img src="images/velocidadeinicialTorriceli.png" alt=""></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><label for="V"><span title="Velocidade">v</span> </label><input class="valores" id="V" name="velocidade" type="number">ㅤㅤㅤㅤㅤ<label for="A1"><span title="Aceleração">a</span> </label><input class="valores" id="A1" name="Aceleração1" type="number">ㅤㅤㅤㅤㅤ<label for="S1"><span title="Variação do Espaço">ΔS</span> <input class="valores" name="espaco1" id="S1" type="number"></label></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th><button onclick="pegarValor1()" class="botao" >Calcular!</button></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><b>RESULTADO :</b></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><table align="center" class="resultado"><tr><th><div id="resultado1"></div></th></tr></table></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th><hr/></th>
+        </tr>
+        <tr>
+            <th><h3>Aceleração</h3></th>
+        </tr>
+        <tr>
+            <th class="removeB">Para calcular a Aceleração, é preciso ter o valor da Velocidade.</th>
+        </tr>
+        <tr>
+            <th><img src="images/aceleracaoTorriceli.png" alt=""></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><label for="V1"><span title="Velocidade">v</span> </label><input class="valores" id="V1" name="velocidade1" type="number">ㅤㅤㅤㅤㅤ<label for="Vo1"><span title="Velocidade Inicial">v<sub>o</sub></span> </label><input class="valores" id="Vo1" name="Vo1" type="number">ㅤㅤㅤㅤㅤ<label for="S2"><span title="Variação do Espaço">ΔS</span> <input class="valores" name="espaco2" id="S2" type="number"></label></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th><button onclick="pegarValor2()" class="botao" >Calcular!</button></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><b>RESULTADO :</b></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><table align="center" class="resultado"><tr><th><div id="resultado2"></div></th></tr></table></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th><hr/></th>
+        </tr>
+        <tr>
+            <th><h3>Variação do Espaço</h3></th>
+        </tr>
+        <tr>
+            <th class="removeB">Para calcular a Variação do Espaço, é preciso ter o valor da Velocidade.</th>
+        </tr>
+        <tr>
+            <th><img src="images/deltaSTorriceli.png" alt=""></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><label for="V2"><span title="Velocidade">v</span> </label><input class="valores" id="V2" name="velocidade2" type="number">ㅤㅤㅤㅤㅤ<label for="Vo2"><span title="Velocidade Inicial">v<sub>o</sub></span> </label><input class="valores" id="Vo2" name="Vo2" type="number">ㅤㅤㅤㅤㅤ<label for="A2"><span title="Aceleração">a</span> <input class="valores" name="aceleracao2" id="A2" type="number"></label></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th><button onclick="pegarValor3()" class="botao" >Calcular!</button></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><b>RESULTADO :</b></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+        <tr>
+            <th class="removeB"><table align="center" class="resultado"><tr><th><div id="resultado3"></div></th></tr></table></th>
+        </tr>
+        <tr>
+            <td>ㅤ</td>
+        </tr>
+    </table>
+    
+<br/><br/><br/><br/>
+
+<div class="rodape">
+    <p><a class="semlink" href="contato.html">Contato</a></p>
+    <p><a class="semlink" href="PF.html">PF</a></p>
+    <p><a href="sobre.html" class="semlink">Sobre</a></p>
+</div>
+
+<br/>
+
+    <script src="JS/torriceli.js"></script>
+</body>
+</html>
