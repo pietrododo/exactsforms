@@ -4,7 +4,7 @@ function pegarValor() {
     let Tempo = document.getElementById('T').value;
     let resultado = Number(Capital) * ((1 + (Number(Taxa) * 0.01)) ** Number(Tempo))
     let resultado1 = document.getElementById('resultado');
-    resultado1.textContent = "J = " + "R$" + resultado.toFixed(2);
+    resultado1.textContent = "M = " + "R$" + resultado.toFixed(2);
   }
 
 function pegarValor1() {

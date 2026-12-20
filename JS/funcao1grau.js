@@ -1,24 +1,28 @@
 function pegarValor() {
-    let vNum1 = document.getElementById('A').value;
-    let vNum2 = document.getElementById('B').value;
+    let vNum1 = Number(document.getElementById('A').value);
+    let vNum2 = Number(document.getElementById('B').value);
     let vA;
-    if (vNum1 >= 0){
+    if (vNum1 > 0) {
         vA = 'Crescente';
-    }else{
+    } else if (vNum1 < 0) {
         vA = 'Decrescente';
+    } else {
+        vA = 'Constante';
     }
-    let vY = vNum2;
-    let vX = (-vNum2) / vNum1;
     let resultado1 = document.getElementById('resultado');
     resultado1.textContent = "A = " + vA;
-    if(!isFinite(vX)){
-      vX = 0;
-    }
     let resultado2 = document.getElementById('resultado1');
-    resultado2.textContent = "x = " + vX.toFixed(2) + " | " + "y = " + vY;
-  }
-
-
+    if (vNum1 === 0) {
+        if (vNum2 === 0) {
+            resultado2.textContent = "x = infinitas soluções | y = " + vNum2;
+        } else {
+            resultado2.textContent = "x = não existe | y = " + vNum2;
+        }
+        return;
+    }
+    let vX = (-vNum2) / vNum1;
+    resultado2.textContent = "x = " + vX.toFixed(2) + " | " + "y = " + vNum2;
+}
 
 function pegarValor1() {
     let vNum3 = document.getElementById('X').value;

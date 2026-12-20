@@ -19,18 +19,43 @@ function pegarValor1() {
   }
 
 function pegarValor2() {
-    let Espaco1 = document.getElementById('S1').value;
-    let VelocidadeInicial2 = document.getElementById('Vo2').value;
-    let Aceleração2 = document.getElementById('A2').value;
-    let EspacoInicial1 = document.getElementById('So1').value;
-    let resultado4 = (Number(EspacoInicial1) - Number(Espaco1)) + Number(VelocidadeInicial2);
-    let resultado44 = (Number(Aceleração2) / 2);
-    let resultado444 = (Number(resultado4) / (Number(resultado44) * (-1) )) ** 0.5;
-    if(!isFinite(resultado444)){
-      resultado444 = 0;
-    }
+    let s = Number(document.getElementById('S1').value);
+    let vo = Number(document.getElementById('Vo2').value);
+    let a = Number(document.getElementById('A2').value);
+    let so = Number(document.getElementById('So1').value);
     let resultado5 = document.getElementById('resultado2');
-    resultado5.textContent = "t = " + resultado444.toFixed(2) + " S";
+    if (a === 0) {
+      if (vo === 0) {
+        resultado5.textContent = "Sem solução única (a = 0 e vo = 0)";
+        return;
+      }
+      let t = (s - so) / vo;
+      if (t < 0) {
+        resultado5.textContent = "Sem solução física (t < 0)";
+      } else {
+        resultado5.textContent = "t = " + t.toFixed(2) + " S";
+      }
+      return;
+    }
+    let A = a / 2;
+    let B = vo;
+    let C = so - s;
+    let delta = (B ** 2) - 4 * A * C;
+    if (delta < 0) {
+      resultado5.textContent = "Sem solução real (Δ < 0)";
+      return;
+    }
+    let raiz = delta ** 0.5;
+    let t1 = (-B + raiz) / (2 * A);
+    let t2 = (-B - raiz) / (2 * A);
+    let validos = [t1, t2].filter(function(t) { return t >= 0; }).sort(function(x, y) { return x - y; });
+    if (validos.length === 0) {
+      resultado5.textContent = "Sem solução física (t < 0)";
+    } else if (validos.length === 1 || Math.abs(validos[0] - validos[1]) < 1e-9) {
+      resultado5.textContent = "t = " + validos[0].toFixed(2) + " S";
+    } else {
+      resultado5.textContent = "t1 = " + validos[0].toFixed(2) + " S | t2 = " + validos[1].toFixed(2) + " S";
+    }
   }
 
 function pegarValor3() {

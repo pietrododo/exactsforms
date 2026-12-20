@@ -23,7 +23,7 @@ function pegarValor2() {
     let Juros1 = document.getElementById('J1').value;
     let Capital1 = document.getElementById('C1').value;
     let Tempo2 = document.getElementById('T2').value;
-    let resultado4 = Number(Juros1) / (Number(Capital1) * Number(Tempo2));
+    let resultado4 = (Number(Juros1) / (Number(Capital1) * Number(Tempo2))) * 100;
     if(!isFinite(resultado4)){
       resultado4 = 0;
     }
